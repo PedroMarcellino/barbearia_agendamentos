@@ -1,0 +1,65 @@
+<main class="auth-page">
+  <section class="auth-visual" aria-label="Cadastro da barbearia">
+    <a class="brand" routerLink="/">
+      <span>NB</span>
+      <strong>Navalha & Brasa</strong>
+    </a>
+    <div>
+      <p class="eyebrow">Novo cliente</p>
+      <h1>Crie sua conta e agilize seu proximo corte.</h1>
+      <p>
+        Deixe seu perfil pronto para reservar horarios, receber lembretes e acompanhar seus
+        servicos favoritos.
+      </p>
+    </div>
+  </section>
+
+  <section class="auth-panel" aria-labelledby="register-title">
+    <a class="back-link" routerLink="/">Voltar para o inicio</a>
+
+    <div class="form-heading">
+      <span class="eyebrow">Cadastro</span>
+      <h2 id="register-title">Dados iniciais</h2>
+      <p>Preencha as informacoes basicas para criar seu acesso.</p>
+    </div>
+
+    <form class="auth-form">
+      <label>
+        Nome completo
+        <input type="text" name="name" placeholder="Seu nome" autocomplete="name" />
+      </label>
+
+      <label>
+        Telefone
+        <input type="tel" name="phone" placeholder="(00) 00000-0000" autocomplete="tel" />
+      </label>
+
+      <label>
+        E-mail
+        <input type="email" name="email" placeholder="voce@email.com" autocomplete="email" />
+      </label>
+
+      <label>
+        Senha
+        <input
+          type="password"
+          name="password"
+          placeholder="Crie uma senha"
+          autocomplete="new-password"
+        />
+      </label>
+
+      <label class="check-label">
+        <input type="checkbox" name="terms" />
+        Aceito receber comunicados sobre meus agendamentos.
+      </label>
+
+      <button type="submit">Cadastrar</button>
+    </form>
+
+    <p class="switch-auth">
+      Ja tem conta?
+      <a routerLink="/login">Entrar</a>
+    </p>
+  </section>
+</main>

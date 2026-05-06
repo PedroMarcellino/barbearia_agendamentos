@@ -1,0 +1,57 @@
+<main class="auth-page">
+  <section class="auth-visual" aria-label="Barbearia Navalha e Brasa">
+    <a class="brand" routerLink="/">
+      <span>NB</span>
+      <strong>Navalha & Brasa</strong>
+    </a>
+    <div>
+      <p class="eyebrow">Area do cliente</p>
+      <h1>Entre para gerenciar seus horarios.</h1>
+      <p>
+        Consulte proximos agendamentos, favorite servicos e mantenha seus dados atualizados.
+      </p>
+    </div>
+  </section>
+
+  <section class="auth-panel" aria-labelledby="login-title">
+    <a class="back-link" routerLink="/">Voltar para o inicio</a>
+
+    <div class="form-heading">
+      <span class="eyebrow">Login</span>
+      <h2 id="login-title">Acesse sua conta</h2>
+      <p>Use seu e-mail cadastrado para continuar.</p>
+    </div>
+
+    <form class="auth-form">
+      <label>
+        E-mail
+        <input type="email" name="email" placeholder="voce@email.com" autocomplete="email" />
+      </label>
+
+      <label>
+        Senha
+        <input
+          type="password"
+          name="password"
+          placeholder="Sua senha"
+          autocomplete="current-password"
+        />
+      </label>
+
+      <div class="form-row">
+        <label class="check-label">
+          <input type="checkbox" name="remember" />
+          Manter conectado
+        </label>
+        <a href="#">Esqueci a senha</a>
+      </div>
+
+      <button type="submit">Entrar</button>
+    </form>
+
+    <p class="switch-auth">
+      Ainda nao tem conta?
+      <a routerLink="/register">Cadastre-se</a>
+    </p>
+  </section>
+</main>

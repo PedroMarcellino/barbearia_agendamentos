@@ -1,0 +1,121 @@
+<app-site-header />
+
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-media" aria-hidden="true"></div>
+    <div class="hero-content">
+      <p class="eyebrow">Barbearia em alto padrao</p>
+      <h1 id="hero-title">Navalha & Brasa</h1>
+      <p>
+        Corte sob medida, barba alinhada e atendimento pontual para quem leva a propria
+        imagem a serio.
+      </p>
+      <div class="hero-actions">
+        <a class="primary-action" routerLink="/register">Criar conta</a>
+        <a class="secondary-action" href="#servicos">Ver servicos</a>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="Resumo da barbearia">
+      <span>Aberto hoje</span>
+      <strong>09:00 - 20:00</strong>
+      <small>Rua das Palmeiras, 248</small>
+    </aside>
+  </section>
+
+  <section class="intro-band" aria-label="Destaques">
+    @for (item of highlights; track item) {
+      <span>{{ item }}</span>
+    }
+  </section>
+
+  <section id="barbeiro" class="professional-section">
+    <div class="professional-photo">
+      <img
+        src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=900&q=85"
+        alt="Profissional barbeiro preparando atendimento"
+      />
+    </div>
+    <div class="professional-copy">
+      <span class="eyebrow">O profissional</span>
+      <h2 class="section-title">Tecnica limpa, conversa boa e agenda no horario.</h2>
+      <p class="section-copy">
+        Rafael Nogueira e especialista em degradados, desenho de barba e acabamento com navalha.
+        Cada atendimento comeca entendendo seu estilo, rotina e formato do rosto.
+      </p>
+      <div class="stats">
+        <div>
+          <strong>8+</strong>
+          <span>anos de experiencia</span>
+        </div>
+        <div>
+          <strong>4.9</strong>
+          <span>avaliacao media</span>
+        </div>
+        <div>
+          <strong>2k</strong>
+          <span>clientes atendidos</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="barbearia" class="shop-section">
+    <div class="section-heading">
+      <span class="eyebrow">A barbearia</span>
+      <h2 class="section-title">Um espaco feito para desacelerar sem perder tempo.</h2>
+    </div>
+    <div class="shop-grid">
+      <article class="shop-feature">
+        <h3>Conforto de verdade</h3>
+        <p>Cadeiras amplas, musica na medida e cafe sempre pronto para o seu horario.</p>
+      </article>
+      <article class="shop-image wide">
+        <img
+          src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1200&q=85"
+          alt="Interior de barbearia com cadeiras e espelhos"
+        />
+      </article>
+      <article class="shop-image">
+        <img
+          src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=900&q=85"
+          alt="Atendimento de barba com navalha"
+        />
+      </article>
+      <article class="shop-feature accent">
+        <h3>Agenda organizada</h3>
+        <p>Horarios planejados para evitar espera e manter cada servico bem executado.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="servicos" class="services-section">
+    <div class="section-heading center">
+      <span class="eyebrow">Servicos</span>
+      <h2 class="section-title">Escolha o atendimento ideal.</h2>
+      <p class="section-copy">
+        Valores iniciais para a primeira versao da tela. Depois podemos ligar isso ao cadastro,
+        agenda e pagamento.
+      </p>
+    </div>
+
+    <div class="services-grid">
+      @for (service of services; track service.name) {
+        <article class="service-card">
+          <div>
+            <h3>{{ service.name }}</h3>
+            <p>{{ service.description }}</p>
+          </div>
+          <footer>
+            <span>{{ service.duration }}</span>
+            <strong>{{ service.price }}</strong>
+          </footer>
+        </article>
+      }
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <strong>Navalha & Brasa</strong>
+  <span>Barbearia premium com agendamento digital.</span>
+</footer>
